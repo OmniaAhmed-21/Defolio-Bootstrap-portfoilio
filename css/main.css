@@ -1,0 +1,640 @@
+/* ============ Global ============ */
+*, *::before, *::after {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+} 
+body{
+    font-family: system-ui, sans-serif;
+}
+.bg-main{
+    background-color:#F5F5F5;
+}
+.main-title{
+    position: relative;
+    margin-bottom: 64px;
+}
+.main-title::before{
+    content: "";
+    width: 40px;
+    height: 4px;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: -20px;
+    transform: translateX(-50%);
+}
+.main-title h3{
+    font-size: 48px;
+    line-height: 58px;
+    font-weight: 700;
+}
+.main-title p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color:rgb(78, 78, 78) ;
+}
+/* ============ Start nav-bar ============ */
+.my-nav{
+    background-color: rgba(0, 0, 0, 0.862) ;
+    font-weight: 600;
+}
+.navbar .logo{
+    font-size: 30px;
+    line-height: 34px;
+    color: #FFF;
+} 
+.my-nav .my-nav-link{
+    font-size: 17px;
+    line-height: 24px;
+    color: #FFF;
+    position: relative;
+}
+.my-nav .my-nav-link::before{
+    content: "";
+    width: 0%;
+    height: 2px;
+    background-color: #FFF;
+    position: absolute;
+    bottom:0;
+    transition: width .5s;
+}
+.my-nav .my-nav-link:hover::before{
+    width: 60%;
+}
+.nav-link.active::before{
+    width: 60%;
+}
+.dropdown-menu .dropdown-item{
+    padding: 10px 20px;
+}
+.dropdown-menu .dropdown-item:hover{
+    color: #0078FF;
+}
+.dropdown-menu .dropdown {
+    position: relative;
+}
+.dropdown-menu .dropdown .submenu {
+    display: none;
+    position: absolute; 
+    top: 0%;
+    left: 100%;
+}
+.dropdown-menu .dropdown:hover .submenu {
+    display: block;
+}
+/* ============ End Nav-bar ============ */
+/* ============ start Home ============ */
+.home{
+    background-image: url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    position: relative;
+    background-attachment: fixed;
+}
+.home .layer{
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.502);
+}
+.home .layer .home-content{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+}
+.home .layer .home-content h1{
+    font-size: 72px;
+    line-height: 86px;
+    font-weight: 600;
+}
+.home .text-typed::after{
+    content: '';
+    font-size: 40px;
+    line-height: 60px;
+    font-weight: 600;
+    animation:  typed  25s infinite;
+    border-right: 1px solid #FFF;
+    padding-right: 5PX;
+}
+@keyframes typed {
+    0%{
+        content: 'D';
+    }
+    1.3%{
+        content: 'De';
+    }
+    2.6%{
+        content: 'Des';
+    }
+    3.9%{
+        content: 'Desi';
+    }
+    5.2%{
+        content: 'Desig';
+    }
+    6.5%{
+        content: 'Design';
+    }
+    7.8%{
+        content: 'Designe';
+    }
+    9.1%{
+        content: 'Designer';
+    }
+    10.4%{
+        content: 'Designe';
+    }
+    11.7%{
+        content: 'Design';
+    }
+    13%{
+        content: 'Desig';
+    }
+    14.3%{
+        content: 'Desi';
+    }
+    15.6%{
+        content: 'Des';
+    }
+    16.9%{
+        content: 'De';
+    }
+    18.2%{
+        content: 'D';
+    }
+    19.5%{
+        content: '';
+    }
+    20.8%{
+        content: 'D';
+    }
+    22.1%{
+        content: 'De';
+    }
+    23.4%{
+        content: 'Dev';
+    }
+    24.7%{
+        content: 'Deve';
+    }
+    26%{
+        content: 'Devel';
+    }
+    27.3%{
+        content: 'Develo';
+    }
+    28.6%{
+        content: 'Develop';
+    }
+    29.9%{
+        content: 'Develope';
+    }
+    31.2%{
+        content: 'Developer';
+    }
+    32.5%{
+        content: 'Develope';
+    }
+    33.8%{
+        content: 'Develop';
+    }
+    35.1%{
+        content: 'Develo';
+    }
+    36.4%{
+        content: 'Devel';
+    }
+    37.7%{
+        content: 'Deve';
+    }
+    39%{
+        content: 'Dev';
+    }
+    40.3%{
+        content: 'De';
+    }
+    41.6%{
+        content: 'D';
+    }   
+    42.9%{
+        content: '';
+    }
+    44.2%{
+        content: 'F';
+    }
+    45.5%{
+        content: 'Fr';
+    }
+    46.8%{
+        content: 'Fre';
+    }
+    48.1%{
+        content: 'Free';
+    }
+    49.4%{
+        content: 'Freel';
+    }
+    50.7%{
+        content: 'Freela';
+    }
+    52%{
+        content: 'Freelan';
+    }
+    53.3%{
+        content: 'Freelanc';
+    }
+    54.6%{
+        content: 'Freelance';
+    }
+    55.9%{
+        content: 'Freelancer';
+    }
+    57.2%{
+        content: 'Freelance';
+    }
+    58.5%{
+        content: 'Freelanc';
+    }
+    59.8%{
+        content: 'Freelan';
+    }
+    61.1%{
+        content: 'Freela';
+    }
+    62.4%{
+        content: 'Freel';
+    }
+    63.7%{
+        content: 'Free';
+    }
+    65%{
+        content: 'Fre';
+    }
+    66.3%{
+        content: 'Fr';
+    }
+    67.6%{
+        content: 'F';
+    }
+    68.9%{
+        content: '';
+    }
+    70.2%{
+        content: 'P';
+    }
+    71.5%{
+        content: 'Ph';
+    }
+    72.8%{
+        content: 'Pho';
+    }
+    74.1%{
+        content: 'Phot';
+    }
+    75.4%{
+        content: 'Photo';
+    }
+    76.7%{
+        content: 'Photog';
+    }
+    78%{
+        content: 'Photogr';
+    }
+    79.3%{
+        content: 'Photogra';
+    }
+    80.6%{
+        content: 'Photograp';
+    }
+    81.9%{
+        content: 'Photograph';
+    }
+    83.2%{
+        content: 'Photographe';
+    }
+    84.5%{
+        content: 'Photographer';
+    }
+    85.8%{
+        content: 'Photographe';
+    }
+    87.1%{
+        content: 'Photograph';
+    }
+    88.4%{
+        content: 'Photograp';
+    }
+    89.7%{
+        content: 'Photogra';
+    }
+    91%{
+        content: 'Photogr';
+    }
+    92.3%{
+        content: 'Photog';
+    }
+    93.6%{
+        content: 'Photo';
+    }
+    94.9%{
+        content: 'Phot';
+    }
+    96.2%{
+        content: 'Pho';
+    }
+    97.5%{
+        content: 'Ph';
+    }
+    98.8%{
+        content: 'P';
+    }
+    100%{
+        content: '';
+    }
+}
+/* ============ End Home ============ */
+/* ============ Start about ============ */
+.about .inner{
+    padding: 64px 48px ;
+}
+.about .about-info span ,
+p
+{
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+}
+.about .about-info ul{
+    padding-left: 0;
+}
+.about .about-info li{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+.about .skill .progress{
+    background-color:#CDE1F8;
+    margin-top: 8px;
+    margin-bottom: 20px;
+    height: 11.188px;
+}
+.title-box h5{
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 500;
+    position: relative;
+    margin-bottom: 48px;
+}
+.title-box h5::before{
+    content: "";
+    width: 100px;
+    height: 3px;
+    background-color: #0078FF;
+    position: absolute;
+    bottom: -10px;
+}
+.about .about-me p{
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+    margin-bottom: 16px;
+}
+/* ============ End about ============ */
+/* ============ Start Services  ============ */
+.services .item {
+    padding: 40px 21px;
+}
+.services .item .icon{
+    width: 100px;
+    height: 100px;
+    box-shadow: rgb(0, 120, 255) 0px 0px 0px 10px;
+    transition: all 1s;
+}
+.services .item .icon span{
+    font-size: 40px;
+    font-weight: 400;
+}
+.services .item:hover .icon{
+    background-color: rgb(0, 120, 255);
+    box-shadow:#CDE1F8 0px 0px 0px 10px;
+    color: white;
+}
+.services .item .service-content h2{
+    font-size: 22px;
+    line-height: 27px;
+    font-weight: 500;
+    padding: 7px 0;
+}
+.services .item .service-content p{
+    font-size: 16px;
+    line-height: 24px; 
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+.services .counter{
+    background-image: url(../images/post-3.jpg) ;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+}
+.services .counter .layer{
+    background-color: #0366d7cb;
+    padding: 128px 0;
+}
+.services .counter .counter-box{
+    margin-bottom: 29px;
+}
+.services .counter .counter-box .icon{
+    width: 60px;
+    height: 60px;
+    box-shadow: 0px 0px 0px 10px  #CDE1F8;
+    font-size: 32px;
+}
+.services .counter .counter-box .content-counter h2{
+    font-size: 32px;
+    line-height: 48px;
+    font-weight: 400;
+
+}
+.services .counter .counter-box .content-counter span{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+
+}
+/* ============ End Services  ============ */
+/* ============ Start portfolio  ============ */
+.portfolio h2{
+    font-size: 19px;
+    line-height: 23px;
+    font-weight: 500;
+}
+.portfolio p{
+    font-size: 13px;
+    line-height: 19px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+}
+.portfolio .special-web{
+    color: rgb(0, 120, 255);
+}
+.portfolio .icon-plus{
+    width: 40px;
+    height: 40px;
+    box-shadow: 0px 0px 0px 3px #0078FF;
+    font-size: 25px;
+    border-radius: 50%;
+}
+.portfolio img{
+    transition: transform 1s;
+}
+.portfolio .card:hover img{
+    transform: scale(1.5);
+}
+/* ============ End portfolio  ============ */
+/* ============ Start testimonial  ============ */
+.carosel .testimonial{
+    background-image: url(../images/overlay-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.carosel .testimonial .layer{
+    background-color: #0366d77e;
+    padding: 128px 0;
+}
+.carosel .testimonial .carousel-indicators [data-bs-target] {
+    width: 12px;
+    height: 12px;
+    background-color: white;
+    border-radius: 50%;
+}
+.carosel .testimonial span{
+    font-size: 22px;
+    font-weight: 600px;
+    line-height: 34px;
+}
+/* ============ End testimonial  ============ */
+/* ============ Start Blog   ============ */
+.blog .category{
+    font-size: 13px;
+    line-height: 25px;
+    font-weight: 400;
+    position: absolute;
+    padding: 0px 15px;
+    background-color: #0078FF;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.blog .category h6{
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 400;
+
+}
+.blog .card-body h3{
+    font-size: 21px;
+    line-height: 25px;
+    font-weight: 500;
+    margin-top: 10px;
+    transition: color 1s;
+}
+.blog .card-body h3:hover{
+    color: #0078FF;
+}
+.blog .card-body p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    color: rgb(78, 78, 78);
+    margin-top: 10px; 
+}
+.blog .card-footer img{
+    width: 40px;
+}
+.blog .card-footer .post-author .author{
+    color: black;
+    transition: color 1s;
+}
+.blog .card-footer .post-author :hover .author{
+    color: #0078FF;
+
+}
+.blog .card-footer .post-date{
+    color:rgb(78, 78, 78) ;
+}
+/* ============ Start Contact   ============ */
+.contact{
+    box-shadow: 0px 1px 3px rgba(0, 0, 0, 0.25);
+    position: relative;
+    z-index: 5;
+}
+.contact .contact-bg{
+    background-image: url(../images/overlay-bg.jpg);
+    background-position: center center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.contact .contact-bg .layer{
+    background-color: #0366d77e;
+    padding: 128px 0;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+}
+.contact p{
+    font-size: 20px;
+    line-height: 30px;
+    font-weight: 300;
+    margin-bottom: 16px;
+}
+.contact input{
+    padding: 10px 15px;
+    border: 1px solid #DEE2E6;
+}
+.contact button{
+    padding: 10px 24px;
+    background-color: #0078FF;
+    color: #FFF;
+    font-size: 19px;
+    border: transparent;
+    box-shadow: 0px 0px 0px 0px #0078FF;
+    transition:  box-shadow 0.5s;
+}
+.contact button:hover{
+    box-shadow: 0px 0px 0px 3px #CDE1F8;
+}
+.contact .icon-social{
+    width: 40px;
+    height:40px;
+    border-radius: 50%;
+    box-shadow: 0px 0px 0px 3px #0078FF;
+    font-size: 20px;
+    transition: all 1s;
+}
+.contact .icon-social:hover{
+    background-color: #0078FF;
+    box-shadow: 0px 0px 0px 3px #CDE1F8;
+}
+.contact .icon-social .icon-span{
+    transition: color 1s;
+
+}
+.contact .icon-social:hover .icon-span{
+    color: #FFF !important;
+}
+/* ============  End Contact  ============ */
+/* ============  Start footer  ============ */
+.footer .copyright-box{
+    padding: 20px 0;
+    background-color: #0062D3;
+}
+.footer p{
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+}
+/* ============ End footer ============ */
